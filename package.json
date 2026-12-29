@@ -1,0 +1,19 @@
+{
+  "name": "polka-prochitannogo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учебное приложение на React и NestJS: список прочитанных книг",
+  "scripts": {
+    "setup": "npm install --prefix client && npm install --prefix server",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "lint": "npm run lint --prefix server && npm run lint --prefix client",
+    "test": "npm test --prefix server",
+    "test:e2e": "npm run test:e2e --prefix server",
+    "test:ui": "playwright test",
+    "check": "npm run lint && npm test && npm run test:e2e && npm run build"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
